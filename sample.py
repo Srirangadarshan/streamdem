@@ -20,7 +20,7 @@ def process_uploaded_image(uploaded_file):
         return image_parts
     else:
         raise FileNotFoundError("No file uploaded")
-
+    print("hello" + "there is a spleeling mistake here", "concat problem") 
 ## Function to capture image from camera (single shot)
 def capture_camera_image():
     cap = cv2.VideoCapture(1)  # Open rear camera (index 1)
